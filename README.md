@@ -2,7 +2,6 @@
 
 A small Docker lab for learning network discovery and security testing with intentionally vulnerable services.
 
-> **Safety:** use this lab only on a machine you control. Do not publish container ports or attach these containers to trusted or production networks. Metasploitable is deliberately vulnerable. The setup below avoids Docker's `--privileged` mode.
 
 ## Requirements
 
